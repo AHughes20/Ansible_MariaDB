@@ -1,0 +1,9 @@
+---
+- name: testing
+  hosts: rhel_hosts
+  become: yes
+  tasks:
+    - name: other stuff
+      ansible.builtin.dnf:
+        name: mariadb-server
+        state: installed

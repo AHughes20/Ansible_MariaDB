@@ -1,0 +1,7 @@
+[rhel_hosts]
+rhel9 ansible_host=ns1.lab.prod
+
+[rhel_hosts:vars]
+ansible_user=falkor
+ansible_password=password
+ansible_become_pass=password
